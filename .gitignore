@@ -1,0 +1,27 @@
+# Local R sessions and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Unreleased policy texts, derived data and analysis
+/data/raw/
+/data/private/
+/data/processed/
+/data/derived/
+/corpus/
+/private/
+/results/
+/output/
+/models/
+*.rds
+*.rda
+*.nvpx
+*.nvp
+
+# Credentials and local files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
