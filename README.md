@@ -1,38 +1,25 @@
-# Comparative AI Governance and Policy Analysis
+# Soft Ethics vs. Hard Regulation
 
-**Soft Ethics vs. Hard Regulation: Comparing AI Governance in China and the Nordic Countries**
+A Comparative Study of AI Governance Tools and Trust-Building in China and the Nordic Region, based on approximately 100 policy documents.
 
-An academic research project by [Guanrui Hong](https://github.com/hgr32), presented at Data for Policy 2025 in Shanghai.
+## Workflow
 
-## Research focus
+1. `01_text_preparation.R` — Import and clean policy texts.
+2. `02_stm_analysis.R` — Estimate separate STM models and export topic proportions and keywords.
+3. `03_comparative_analysis.R` — Classify topics and compare governance-topic shares.
+4. `04_fsqca_analysis.R` — Case-level fuzzy-set calibration, truth tables and configurational analysis.
 
-How do different institutional settings shape the ways governments frame and regulate artificial intelligence?
+## Run
 
-The project examines contrasts in AI governance approaches, including the relationship between ethical principles, policy commitments, and regulatory instruments. It draws on comparative public policy and digital governance research to investigate how policy priorities vary across institutional contexts.
+Install the packages:
 
-## Research design
+```r
+install.packages(c("readtext", "readr", "dplyr", "stringr",
+                   "quanteda", "stopwords", "stm", "QCA"))
+```
 
-| Component | Description |
-|---|---|
-| Comparative scope | China and the Nordic countries |
-| Material | Approximately 100 AI governance policy documents |
-| Quantitative text analysis | Structural topic modelling (STM) in R |
-| Comparative analysis | Fuzzy-set qualitative comparative analysis (fsQCA), covering six cases |
-| Qualitative analysis | Policy-text interpretation and coding using NVivo |
+Open the project in RStudio. Place policy documents in `data/raw/China/` and `data/raw/Nordic/`, then run the scripts in order.
 
-The project combines computational text analysis with qualitative interpretation. Topic models help identify patterns in policy language, while comparative and qualitative approaches contextualise those patterns in country-level institutional settings. The six-case fsQCA explores configurations rather than treating a small sample as evidence of a population-level statistical relationship.
+After estimating the STM models, review the topic labels and complete `STM_outputs_full/topic_map_template.csv` with Soft, Hard or Neutral categories. Save it as `STM_outputs_full/topic_map.csv` before running the comparison.
 
-Cross-country policy-document comparisons require particular care when interpreting patterns: document selection, policy genres, language and translation choices can affect the comparability of observed textual differences. Topic prevalence is not, by itself, a measure of policy implementation or regulatory effectiveness.
-
-## Research interests
-
-AI governance · Comparative public policy · Regulation · Digital governance · Computational social science · Policy text analysis
-
-## Repository status
-
-**Project documentation only.** The policy-document corpus, analytical scripts, calibration details and empirical findings have not been released here. This repository is not currently an executable replication package.
-
-- [Corpus and source documentation](data/README.md)
-- [.gitignore](.gitignore): excludes unreleased research materials and local analysis files by default.
-
-Any future release would require source verification, documentation of the corpus and modelling decisions, and review of access and reuse conditions.
+For fsQCA, prepare `data/derived/fsqca_cases.csv` (one row per case, with `case_id`, conditions and outcome) and `data/derived/fsqca_calibration.csv` (`variable`, `nonmembership`, `crossover`, `membership`). Set the outcome, cutoffs and any directional expectations in the fourth script.
