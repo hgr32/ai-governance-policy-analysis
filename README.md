@@ -15,7 +15,7 @@ The project examines contrasts in AI governance approaches, including the relati
 | Component | Description |
 |---|---|
 | Comparative scope | China and the Nordic countries |
-| Material | Approximately 200 AI governance policy documents |
+| Material | Approximately 100 AI governance policy documents |
 | Quantitative text analysis | Structural topic modelling (STM) in R |
 | Comparative analysis | Fuzzy-set qualitative comparative analysis (fsQCA), covering six cases |
 | Qualitative analysis | Policy-text interpretation and coding using NVivo |
