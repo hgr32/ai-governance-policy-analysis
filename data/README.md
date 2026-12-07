@@ -1,6 +1,6 @@
 # Corpus and source documentation
 
-The underlying research examines approximately 200 AI governance policy documents from China and the Nordic countries. This document records the scope and documentation principles for a prospective research-material release; it is not a complete corpus manifest.
+The underlying research examines approximately 100 AI governance policy documents from China and the Nordic countries. This document records the scope and documentation principles for a prospective research-material release; it is not a complete corpus manifest.
 
 ## Source scope
 
