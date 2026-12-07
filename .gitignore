@@ -14,6 +14,9 @@
 /results/
 /output/
 /models/
+/STM_outputs_full/
+/analysis_outputs/
+/fsqca_outputs/
 *.rds
 *.rda
 *.nvpx
